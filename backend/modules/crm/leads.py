@@ -1,3 +1,10 @@
+from fastapi import APIRouter
+
+router = APIRouter()
+
+@router.get("/health")
+def health():
+    return {"status":"ok"}
 
 
 import sqlite3
@@ -14,4 +21,5 @@ def salvar_lead(nome,telefone,mensagem):
 
     conn.commit()
     conn.close()
+
 
