@@ -1,0 +1,130 @@
+
+<!DOCTYPE html>
+
+<html lang="pt-br">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>OSSO Digital Dashboard</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<style>
+
+body{
+background:#0f172a;
+color:white;
+font-family:Arial, Helvetica, sans-serif;
+}
+
+.sidebar{
+width:220px;
+height:100vh;
+background:#020617;
+position:fixed;
+padding:20px;
+}
+
+.logo{
+font-size:22px;
+color:#22c55e;
+font-weight:bold;
+margin-bottom:30px;
+}
+
+.menu a{
+display:block;
+color:#94a3b8;
+margin-bottom:12px;
+text-decoration:none;
+}
+
+.menu a:hover{
+color:white;
+}
+
+.content{
+margin-left:240px;
+padding:40px;
+}
+
+.card{
+background:#1e293b;
+border:none;
+border-radius:10px;
+}
+
+.table{
+margin-top:20px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="sidebar">
+
+<div class="logo">OSSO Digital</div>
+
+<div class="menu">
+
+<a href="#">Dashboard</a> <a href="#">Leads</a> <a href="#">Agenda</a> <a href="#">Financeiro</a>
+
+</div>
+
+</div>
+
+<div class="content">
+
+<h2 class="mb-4">Dashboard</h2>
+
+<div class="row mb-4">
+
+<div class="col-md-3">
+<div class="card p-3">
+
+<h6>Total Leads</h6>
+<h2 id="total_leads">0</h2>
+
+</div>
+</div>
+
+</div>
+
+<div class="card p-4">
+
+<h5>Clientes</h5>
+
+<table class="table table-dark table-hover">
+
+<thead>
+
+<tr>
+
+<th>Nome</th>
+<th>Telefone</th>
+<th>Mensagem</th>
+
+</tr>
+
+</thead>
+
+<tbody id="leads_table">
+
+</tbody>
+
+</table>
+
+</div>
+
+</div>
+
+<script src="app.js"></script>
+
+</body>
+</html>
